@@ -492,7 +492,9 @@ dialog .muted { line-height: 1.5; }
   .card-body { padding: 12px; }
   .cal-cell { min-height: 54px; }
   .event-chip {
+    width: 100%;
     height: 5px;
+    flex: none;
     padding: 0;
     border-left: 0;
     border-radius: 3px;
