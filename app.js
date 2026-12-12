@@ -1080,7 +1080,7 @@
     });
     $('#budgetDate').value = todayISO();
     $('#repoLink').href = location.hostname.endsWith('github.io')
-      ? 'https://github.com/JanVanHal/family-dashboard' : '#';
+      ? 'https://github.com/JanVanHal/family-dashboard-local' : '#';
 
     wireCardChrome();
     wireMembers();

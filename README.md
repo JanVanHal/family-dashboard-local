@@ -2,7 +2,7 @@
 
 A single-page family dashboard that runs entirely in the browser. No backend, no accounts, no tracking. Open it, add your family, and everything is saved in `localStorage` on that device.
 
-**Live:** https://janvanhal.github.io/family-dashboard/
+**Live:** https://janvanhal.github.io/family-dashboard-local/
 
 ## What is inside
 
