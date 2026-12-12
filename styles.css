@@ -491,7 +491,16 @@ dialog .muted { line-height: 1.5; }
   .topbar { padding: 16px 12px 6px; }
   .card-body { padding: 12px; }
   .cal-cell { min-height: 54px; }
-  .event-chip { font-size: 0.6rem; }
+  .event-chip {
+    height: 5px;
+    padding: 0;
+    border-left: 0;
+    border-radius: 3px;
+    background: var(--chip);
+    font-size: 0;
+    line-height: 0;
+  }
+  .more-chip { font-size: 0.6rem; }
   .forecast { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .weather-temp { font-size: 1.6rem; }
 }
